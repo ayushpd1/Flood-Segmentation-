@@ -121,6 +121,4 @@ To run outside Colab, remove the `google.colab` import and the `drive.mount(...)
 - Flood imagery and labels: [Sen1Floods11](https://github.com/cloudtostreet/Sen1Floods11) (Sentinel-1 data from ESA / Copernicus).
 - Built with PyTorch and torchvision.
 
-## License
 
-Add your preferred license here (for example MIT).
